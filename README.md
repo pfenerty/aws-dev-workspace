@@ -1,5 +1,9 @@
 # aws-dev-workspace
 
+> **Archived.** The dev workspace now lives in
+> [pfenerty/cloudlab-iac](https://github.com/pfenerty/cloudlab-iac) as
+> `modules/workspace`, alongside the Teleport server it joins.
+
 An ephemeral, isolated cloud development workspace in AWS, reached only through
 a self-hosted [Teleport](https://goteleport.com/) cluster (see
 [`talos-aws-terraform/modules/teleport`](https://github.com/pfenerty/talos-aws-terraform/tree/main/modules/teleport)).
