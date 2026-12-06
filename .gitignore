@@ -1,0 +1,36 @@
+# Terraform / OpenTofu
+**/.terraform/*
+**/.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+tfplan
+
+# Packer
+packer_cache/
+manifest.json
+
+# Teleport / tbot identities written by tooling: never commit
+*.pem
+identity
+tbot-data/
+
+.DS_Store
+.tokensave
+
+# Beads / Dolt files (added by bd init)
+.dolt/
+*.db
+.beads-credential-key
+.beads/proxieddb/
+*.gate.lock*
+.beads.gate.lock
